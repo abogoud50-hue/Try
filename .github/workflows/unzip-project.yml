@@ -16,7 +16,7 @@ jobs:
         run: |
           set -e
           mkdir -p /tmp/project
-          unzip -q "اسم الملف الجديد" -d /tmp/project
+          unzip -q "try.zip" -d /tmp/project
 
           SOURCE="/tmp/project"
           while [ "$(find "$SOURCE" -mindepth 1 -maxdepth 1 | wc -l)" -eq 1 ] && [ -d "$(find "$SOURCE" -mindepth 1 -maxdepth 1 -type d)" ]; do
@@ -24,7 +24,7 @@ jobs:
           done
 
           cp -a "$SOURCE"/. .
-          rm -f "اسم الملف الجديد"
+          rm -f "try.zip"
 
       - name: Commit project files
         run: |
