@@ -1,3 +1,4 @@
+
 name: Extract Project to Root
 
 on:
@@ -23,7 +24,7 @@ jobs:
             SOURCE="$(find "$SOURCE" -mindepth 1 -maxdepth 1 -type d)"
           done
 
-          cp -a "$SOURCE"/. .
+          rsync -a --exclude='.github/' "$SOURCE"/ ./
           rm -f "try.zip"
 
       - name: Commit project files
@@ -33,3 +34,4 @@ jobs:
           git add -A
           git commit -m "Extract project to root" || echo "No changes"
           git push
+          
