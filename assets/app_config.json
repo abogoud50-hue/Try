@@ -5,13 +5,13 @@
   "welcomeSubtitle": "تواصل، شارك، وابنِ دائرتك بأسلوب عصري يشبهك.",
   "startText": "ابدأ الآن",
   "font": "",
-  "homeStyle": "grid",
+  "homeStyle": "list",
   "primary": "#6a3df0",
   "secondary": "#ff4f8b",
   "background": "#faf7f2",
   "text": "#17142b",
-  "bodySize": 14.0,
-  "titleSize": 22.0,
+  "bodySize": 14,
+  "titleSize": 22,
   "sections": [
     {
       "id": "home",
@@ -39,23 +39,30 @@
     }
   ],
   "ui": {
-    "showFab": true,
+    "showFab": false,
     "showStories": true,
     "showComposer": true,
-    "composerImageBtn": true,
+    "composerImageBtn": false,
     "composerWriteBtn": false,
     "composerAvatarSeparate": false,
     "postAvatar": true,
     "postAvatarSeparate": false,
-    "postHandle": true,
+    "postHandle": false,
     "postTime": true,
     "postMore": true,
     "postLike": true,
     "postComment": true,
     "postShare": true,
     "postSave": true,
-    "postBorder": true,
+    "postBorder": false,
     "postShadow": false,
-    "postRadius": 24.0
+    "postRadius": 22,
+    "avatarFigure": true,
+    "avatarSkin": "#F5D0B5",
+    "avatarMaleHair": "#B5651D",
+    "avatarFemaleHair": "#D4A55A",
+    "avatarMaleBg": "#4C6FFF",
+    "avatarFemaleBg": "#E0457B",
+    "postFlat": true
   }
 }
