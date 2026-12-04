@@ -47,6 +47,11 @@ class ComposerCard extends ConsumerWidget {
                           ?.copyWith(color: context.muted),
                     ),
                   ),
+                  if (sepWrite)
+                    IconButton(
+                      onPressed: () => showComposerSheet(context),
+                      icon: Icon(Icons.edit_rounded, color: cfg.primary),
+                    ),
                   if (cfg.flag('composerImageBtn'))
                     IconButton(
                       onPressed: () => showSoon(context, 'إرفاق الصور'),
@@ -68,14 +73,6 @@ class ComposerCard extends ConsumerWidget {
                 const SizedBox(width: 10),
               ],
               Expanded(child: bubble),
-              if (sepWrite) ...[
-                const SizedBox(width: 10),
-                FilledButton.icon(
-                  onPressed: () => showComposerSheet(context),
-                  icon: const Icon(Icons.edit_rounded, size: 18),
-                  label: const Text('كتابة'),
-                ),
-              ],
             ],
           ),
         );
